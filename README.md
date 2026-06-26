@@ -1,7 +1,7 @@
 # Global Lab Scraper
 
 A Node.js pipeline that discovers, extracts, and verifies university research labs 
-from 6 countries, outputting structured JSON conforming to the Bibby AI lab schema.
+from 6 countries, outputting structured JSON.
 
 ---
 
@@ -92,6 +92,20 @@ output/labs.json
 | Country Coverage | 6 countries — PASS ✓ |
 
 ---
+
+## Screenshots
+**Terminal running pipeline and result summary**
+<img width="1920" height="990" alt="Screenshot (311)" src="https://github.com/user-attachments/assets/1ad782ee-d7e8-4b88-9715-e4fe56df17fe" />
+<img width="1920" height="970" alt="Screenshot (312)" src="https://github.com/user-attachments/assets/9509c68f-1727-4b50-be78-52e69063e2fa" />
+
+**JSON output**
+<img width="1920" height="992" alt="Screenshot (313)" src="https://github.com/user-attachments/assets/b0ec01ab-ba23-4770-b270-468dd942ebef" />
+
+**Evals results**
+<img width="1920" height="994" alt="Screenshot (314)" src="https://github.com/user-attachments/assets/f04946fa-770b-4e10-9de6-2db716422b3f" />
+<img width="1920" height="992" alt="Screenshot (315)" src="https://github.com/user-attachments/assets/90fbb844-28ca-4823-ae8f-b5bc1ce30d6f" />
+
+
 
 ## Decisions Made and Why
 
